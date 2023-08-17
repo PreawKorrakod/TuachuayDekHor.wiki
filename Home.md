@@ -1,9 +1,10 @@
 # Welcome to the TuachuayDekHor wiki!
+# Software Tool Preparation
 
 ***
-# 1. Source Code Depository (Source Code Control)
+# 1. Source Code Depository (Source Code Control) : Github
 ## > วิธีการสมัคร (Registration)
-1. เข้าหน้าเว็บไซต์ githab --> https://github.com/
+1. เข้าหน้าเว็บไซต์ github --> https://github.com/
 2. กดปุ่ม Sign in เพื่อทำการลงทะเบียน กรอก Email และ Password ข้อมูลต่างๆ ดังในภาพ และทำการ Verify your account
 3. ตอบคำถามของเว็บไซต์ไปเรื่อยๆ ตามที่ต้องการและความสนใจ 
 4. เมื่อเข้าสู่หน้าเลือกรูปแบบของการทำงานที่ต้องการ เลือกกด Free 
@@ -14,3 +15,18 @@
 3. กด Create repository
 4. ทำการเชิญ Invite Collaborators เพื่อทำการเชิญคนในทีมมาทำ Project ร่วมกัน
 5. คลิก Add people พิมพ์ชื่อ Username github ของเพื่อนร่วมทีม แล้วกด Add to this repository
+
+***
+# 2.Cloud for App Deployment : Onedrive
+## > วิธีการสมัคร (Registration)
+## > การติดตั้งหรือการตั้งค่า (Configuration)สำหรับการใช้งานของเครื่องมือต่างๆ 
+
+***
+# 3.Development Framework : React
+## > วิธีการสมัคร (Registration)
+## > การติดตั้งหรือการตั้งค่า (Configuration)สำหรับการใช้งานของเครื่องมือต่างๆ 
+
+***
+# 4.Software Tools and Library : Python
+## > วิธีการสมัคร (Registration)
+## > การติดตั้งหรือการตั้งค่า (Configuration)สำหรับการใช้งานของเครื่องมือต่างๆ 
