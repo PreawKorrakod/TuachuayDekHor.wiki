@@ -49,9 +49,14 @@
 2. สร้าง Folder ตั้งชื่อตามต้องการหรือให้เกี่ยวข้องกับ Project ที่ทำ เพื่อให้ผู้ร่วมงานเข้าใจง่าย
 ![S__5718108](https://github.com/s6501012610017/TuachuayDekHor/assets/142489002/6ec4a704-d292-49bc-86ae-4559e20cb05b)
 3. จะได้ Folder ที่ต้องการให้คลิกเข้าไปแล้วทำการกดแชร์
-
+![S__5718109](https://github.com/s6501012610017/TuachuayDekHor/assets/142489002/f0ffb900-0dcb-4fe1-8d4e-d52d48870cf2)
+![S__5718110](https://github.com/s6501012610017/TuachuayDekHor/assets/142489002/f0475a3c-f47a-46f2-8aee-a4c34677c7ac)
 4. เลือกจาก Anyone with the link can edit เป็น specific people ถ้าต้องการกำหนดแบบเฉพาะเจาะจงว่าใครสามารถเข้าถึง project นี้ได้บ้าง (ยกเว้นว่าไม่ได้ต้องการจำกัดเฉพาะคน แต่ต้องการแชร์ด้วยลิงค์ก็สามารถกดคัดลอกลิงค์ส่งให้คนที่จะทำ Project ร่วมกันได้เลย)
+![S__5718111](https://github.com/s6501012610017/TuachuayDekHor/assets/142489002/3351b59f-a243-4a64-ba1c-340ffbf81009)
+![S__5718112](https://github.com/s6501012610017/TuachuayDekHor/assets/142489002/6193b0d9-d4f1-4acb-abe5-36b78c8ea288)
 5. ทำการแชร์สำเร็จ หากต้องการเพิ่มงานใน project ก็สามารถกดคลิกตรงนี้ได้เลย
+![S__5718114](https://github.com/s6501012610017/TuachuayDekHor/assets/142489002/4423eb45-775f-4f02-adfe-4095c8ee8807)
+
 ***
 # 3.Development Framework : React
 ## > วิธีการสมัคร (Registration) 
@@ -61,28 +66,45 @@
 * Downlode Node.js
 1. เข้าสู่เว็บไซต์ : https://nodejs.org/en
 2. กดดาวน์โหลด Recommend for Most Users ทำการ Install กด next ไปเรื่อยๆจน finish
+![Screenshot 2023-08-17 191608](https://github.com/s6501012610017/TuachuayDekHor/assets/142489002/13e17f12-f34e-4886-a337-b1cc20257207)
+![Screenshot 2023-08-17 192048](https://github.com/s6501012610017/TuachuayDekHor/assets/142489002/babcebdd-433d-4c71-a373-5e8f868cc1d7)
+![Screenshot 2023-08-17 192223](https://github.com/s6501012610017/TuachuayDekHor/assets/142489002/7f6b5417-f50b-4dee-bf5d-a4f66f4cc667)
 3. จากนั้นเปิด Command Prompt เพื่อเช็คว่าดาวน์โหลดแล้วติดตั้งเรียบร้อย พิมพ์ node --version จะแสดงเวอร์ชั่นที่ดาวน์โหลด
+![Screenshot 2023-08-17 195008](https://github.com/s6501012610017/TuachuayDekHor/assets/142489002/754675b5-9108-4e95-b531-a93379c32e7f)
 * สำหรับผู้ที่ดาวน์โหลด Visual Studio Code แล้ว ให้ทำตามนี้(แต่ถ้ายังไม่ดาวน์โหลดให้ดาวน์โหลดให้เรียบร้อยก่อน)
 1. เปิด Visual Studio Code กด Extentions 
+![S__122118196](https://github.com/s6501012610017/TuachuayDekHor/assets/142489002/aad8534a-5ddd-4afd-9010-e5bcc2e4610f)
 2. Prettier-Code Formatter ทำการ Install
+![Screenshot 2023-08-17 194027](https://github.com/s6501012610017/TuachuayDekHor/assets/142489002/d1f00ed4-740c-4dd3-a46b-2dc685443ca4)
 3. พิมพ์คำว่า React แล้วดาวน์โหลดดังภาพ
 * Simple React Snippets 
+![Screenshot 2023-08-17 195225](https://github.com/s6501012610017/TuachuayDekHor/assets/142489002/3530b947-04f5-45d9-9cf8-b34f765cd887)
 * VS Code ES7+ React/Redux/React-Native/JS snippets
+![Screenshot 2023-08-17 195302](https://github.com/s6501012610017/TuachuayDekHor/assets/142489002/2ffa1df5-f4cb-4fbb-bcfb-b5de2d30909e)
 
 ***
 # 4. Software Tools and Library: Visual Studio Code and Python
 ## > วิธีการสมัคร (Registration)
 * ไม่มีการสมัครบัญชีหรือการสร้าง account
 ## > การติดตั้งหรือการตั้งค่า (Configuration)สำหรับการใช้งานของเครื่องมือต่างๆ 
-* การติดตั้ง Visual Studio Code
+* การติดตั้ง Visual Studio Code แล้วกดกดดาวน์โหลดตามระบบปฏิบัติการ
 1. เข้าสู้เว็บไซต์: https://code.visualstudio.com/download
+![Screenshot 2023-08-17 210423](https://github.com/s6501012610017/TuachuayDekHor/assets/142489002/ababf1db-6b76-4d8c-9c6f-9cf92a49a5ba)
+![Screenshot 2023-08-17 210423](https://github.com/s6501012610017/TuachuayDekHor/assets/142489002/f8915d2c-854f-460a-8dfc-319c793f9b2f)
+![S__28819458](https://github.com/s6501012610017/TuachuayDekHor/assets/142489002/f4f81fc8-cc14-4d2d-8bd2-edab0b373aad)
 2. เมื่อทำการโหลดให้คลิกที่ไฟล์ .exe ที่มุมล่างซ้ายเพื่อทำการรันเพื่อติดตั้งโปรแกรม
+![Screenshot 2023-08-17 211018](https://github.com/s6501012610017/TuachuayDekHor/assets/142489002/40368308-5709-400b-97de-7de22132d3d6)
 3. กดเลือก Next แล้ว I accept the agreement 
-4. เลือกที่สำหรับการติดตั้งในคอมพิวเตอร์ของคุณ และทำ Shortcut ไว้ในหน้าที่คุณสามารถกดเข้าไปใช้งานได้สะดวก
-5. กด Next แล้วเลือก tasks ตามที่ต้องการ
-6. กด install แล้วรอจนสำเร็จ จึงกด Finish
+![Screenshot 2023-08-17 211027](https://github.com/s6501012610017/TuachuayDekHor/assets/142489002/47b5a761-3df7-4e00-88e0-74a1432f5311)
+4. ทำ Shortcut ไว้ในหน้าที่คุณสามารถกดเข้าไปใช้งานได้สะดวก
+![Screenshot 2023-08-17 211035](https://github.com/s6501012610017/TuachuayDekHor/assets/142489002/af92c0f8-d2c9-45e1-97ac-eae92677719a)
+5. กด install แล้วรอจนสำเร็จ จึงกด Finish
+![Screenshot 2023-08-17 211045](https://github.com/s6501012610017/TuachuayDekHor/assets/142489002/54524ce5-f4d9-4506-a82a-188fe5a1a4fb)
+
 * การติดตั้งส่วนขยาย python ลงใน Visual Studio Code
 1. เข้าสู่เว็บไซต์ : https://www.python.org/ กดเลือก Downloads เวอร์ชั่นตามระบบปฏิบัติการของคุณ
+![Screenshot 2023-08-17 170106](https://github.com/s6501012610017/TuachuayDekHor/assets/142489002/22562ee4-9c4d-4419-862a-36164b2a93ff)
 2. Install ลงเครื่องคอมพิวเตอร์
 3. กดเรียกใช้ Visual Studio Code ในเครื่อง แล้วคลิก Extensions ค้นหา”Python”ในแถบค้นหา
-4. กด Install ดังรูป จากนั้นจึงเริ่มเขียนโค้ดและทำงานของคุณได้เลย
+![Screenshot 2023-08-17 210207](https://github.com/s6501012610017/TuachuayDekHor/assets/142489002/66478678-9e9b-459e-9853-3899317cc3a8)
+4. เมื่อ Install Python extension for Visual Studio Code สำเร็จ จากนั้นจึงเริ่มเขียนโค้ดและทำงานของคุณได้เลย
