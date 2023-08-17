@@ -33,13 +33,26 @@
 4. เลือกจาก Anyone with the link can edit เป็น specific people ถ้าต้องการกำหนดแบบเฉพาะเจาะจงว่าใครสามารถเข้าถึง project นี้ได้บ้าง (ยกเว้นว่าไม่ได้ต้องการจำกัดเฉพาะคน แต่ต้องการแชร์ด้วยลิงค์ก็สามารถกดคัดลอกลิงค์ส่งให้คนที่จะทำ Project ร่วมกันได้เลย)
 5. ทำการแชร์สำเร็จ หากต้องการเพิ่มงานใน project ก็สามารถกดคลิกตรงนี้ได้เลย
 ***
-# 3.Development Framework : Visual Studio Code
+# 3.Development Framework : React
 ## > วิธีการสมัคร (Registration) 
 * ไม่มีการสมัครบัญชีหรือการสร้าง account
 ## > การติดตั้งหรือการตั้งค่า (Configuration)สำหรับการใช้งานของเครื่องมือต่างๆ 
 1. 
 
 ***
-# 4.Software Tools and Library : Python
+# 4. Software Tools and Library: Visual Studio Code and Python
 ## > วิธีการสมัคร (Registration)
+* ไม่มีการสมัครบัญชีหรือการสร้าง account
 ## > การติดตั้งหรือการตั้งค่า (Configuration)สำหรับการใช้งานของเครื่องมือต่างๆ 
+* การติดตั้ง Visual Studio Code
+1. เข้าสู้เว็บไซต์: https://code.visualstudio.com/download
+2. เมื่อทำการโหลดให้คลิกที่ไฟล์ .exe ที่มุมล่างซ้ายเพื่อทำการรันเพื่อติดตั้งโปรแกรม
+3. กดเลือก Next แล้ว I accept the agreement 
+4. เลือกที่สำหรับการติดตั้งในคอมพิวเตอร์ของคุณ และทำ Shortcut ไว้ในหน้าที่คุณสามารถกดเข้าไปใช้งานได้สะดวก
+5. กด Next แล้วเลือก tasks ตามที่ต้องการ
+6. กด install แล้วรอจนสำเร็จ จึงกด Finish
+* การติดตั้งส่วนขยาย python ลงใน Visual Studio Code
+1. เข้าสู่เว็บไซต์ : https://www.python.org/ กดเลือก Downloads เวอร์ชั่นตามระบบปฏิบัติการของคุณ
+2. Install ลงเครื่องคอมพิวเตอร์
+3. กดเรียกใช้ Visual Studio Code ในเครื่อง แล้วคลิก Extensions ค้นหา”Python”ในแถบค้นหา
+4. กด Install ดังรูป จากนั้นจึงเริ่มเขียนโค้ดและทำงานของคุณได้เลย
