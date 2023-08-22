@@ -92,8 +92,8 @@
 
 ![Screenshot 2023-08-17 195008](https://github.com/s6501012610017/TuachuayDekHor/assets/142489002/754675b5-9108-4e95-b531-a93379c32e7f)
 
-* สำหรับผู้ที่ดาวน์โหลด Visual Studio Code แล้ว ให้ทำตามนี้(แต่ถ้ายังไม่ดาวน์โหลดให้ดาวน์โหลดให้เรียบร้อยก่อน)
-* Install Express
+## สำหรับผู้ที่ดาวน์โหลด Visual Studio Code แล้ว ให้ทำตามนี้(แต่ถ้ายังไม่ดาวน์โหลดให้ดาวน์โหลดให้เรียบร้อยก่อน)
+* Install Express.js
 
 1.เปิด Visual Studio Code แล้วเปิด terminal จากนั้นพิมพ์คำว่า npm install express
 ![Screenshot 2023-08-22 205830](https://github.com/s6501012610017/TuachuayDekHor/assets/142489661/da3f8690-11d6-4454-b3b9-515407485037)
@@ -101,6 +101,58 @@
 2.ติดตั้งสำเร็จ
 ![Screenshot 2023-08-22 210107](https://github.com/s6501012610017/TuachuayDekHor/assets/142489661/069c3eb1-1012-417c-a773-5a2d8dea4224)
 
+* Install React
+1.ทำการค้นหาใน google พิมพ์ 'react developer tools' หรือกดที่ลิงค์ : https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi
+
+![2](https://github.com/s6501012610017/TuachuayDekHor/assets/142489002/2400a2ee-ed82-4cec-a84a-957c90395789)
+
+2. กด Add to Chrome --> Add extension
+
+![3](https://github.com/s6501012610017/TuachuayDekHor/assets/142489002/87f454f2-7888-48de-8edf-9ee204a953c1)
+
+![4](https://github.com/s6501012610017/TuachuayDekHor/assets/142489002/e01a1267-bb92-408e-b3f4-efef6ef64076)
+
+3. เปิด Visual Studio Code กด Extension เพื่อ Install extension ดังต่อไปนี้
+
+![S__5808140](https://github.com/s6501012610017/TuachuayDekHor/assets/142489002/5a5d0087-67fc-46b3-ad4d-911d5f7df7a2)
+
+> Prettier - Code formatter
+ 
+![pritt](https://github.com/s6501012610017/TuachuayDekHor/assets/142489002/50dfaadb-6466-44ee-ad1b-43e7efeb99be)
+
+> Auto Rename Tag
+
+![Auto](https://github.com/s6501012610017/TuachuayDekHor/assets/142489002/fffd68a8-639e-4dca-8220-b6c84c940dc3)
+
+> Color Highlight
+
+![color](https://github.com/s6501012610017/TuachuayDekHor/assets/142489002/b1094768-2bb3-4b0b-acfe-1cbb286c3f9a)
+
+4. File --> Open Folder --> New Folder สร้างชื่อ Project ที่ต้องการ เปิด Folder
+
+![7](https://github.com/s6501012610017/TuachuayDekHor/assets/142489002/f55c25a9-7f9c-4ef6-a5b9-186b41cb6fcd)
+
+![8](https://github.com/s6501012610017/TuachuayDekHor/assets/142489002/224845f1-9a53-44c2-91b7-cedf7ca62251)
+
+5. กด Terminal --> New Terminal --> เปลี่ยนจาก PowerShell เป็น Command Prompt 
+
+![9](https://github.com/s6501012610017/TuachuayDekHor/assets/142489002/54823385-0f33-4374-a2f0-11831114885a)
+
+6. ทำการสร้าง Project โดยการพิมพ์ npx create-react-app ชื่อโปรเจคต์หรือชือแอพพลิเคชั่นที่ต้องการ แล้วกด Enter
+
+![11](https://github.com/s6501012610017/TuachuayDekHor/assets/142489002/07fdbf0d-acaa-4b7a-bbe6-2ade7f2d957e)
+
+![12](https://github.com/s6501012610017/TuachuayDekHor/assets/142489002/ce19e900-9af9-4560-b6ad-482a75fd9f4a)
+
+7. รอจนกว่าจะสร้างโปรเจคต์สำเร็จ จะขึ้นข้อความดังภาพ เมื่อต้องการ run app บน Browser ให้พิมพ์ cd ชื่อแอพ กด Enter แล้วตามด้วย npm start
+
+![13](https://github.com/s6501012610017/TuachuayDekHor/assets/142489002/9bd6590c-4e58-4430-a650-533dc1dcece2)
+
+![14](https://github.com/s6501012610017/TuachuayDekHor/assets/142489002/2034ef2a-14ea-473b-bdcb-4d8ab23ce05f)
+
+9. แอพเว็บจะไปปรากฏบน Browser ทำการสร้างไฟล์สำเร็จ
+
+![15](https://github.com/s6501012610017/TuachuayDekHor/assets/142489002/e1f24643-9dc4-406f-b6e2-e4ca4a946c6e)
 
 ***
 # 4. Software Tools and Library: Visual Studio Code 
