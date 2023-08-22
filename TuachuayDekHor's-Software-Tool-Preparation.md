@@ -96,8 +96,11 @@
 * Install Express
 
 1.เปิด Visual Studio Code แล้วเปิด terminal จากนั้นพิมพ์คำว่า npm install express
+![Screenshot 2023-08-22 205830](https://github.com/s6501012610017/TuachuayDekHor/assets/142489661/da3f8690-11d6-4454-b3b9-515407485037)
 
 2.ติดตั้งสำเร็จ
+![Screenshot 2023-08-22 210107](https://github.com/s6501012610017/TuachuayDekHor/assets/142489661/069c3eb1-1012-417c-a773-5a2d8dea4224)
+
 
 ***
 # 4. Software Tools and Library: Visual Studio Code 
