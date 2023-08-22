@@ -77,7 +77,7 @@
 ![S__5718114](https://github.com/s6501012610017/TuachuayDekHor/assets/142489002/4423eb45-775f-4f02-adfe-4095c8ee8807)
 
 ***
-# 3.Development Framework : React
+# 3.Development Framework : Node.js/Express.js/React
 ## > วิธีการสมัคร (Registration) 
 * ไม่มีการสมัครบัญชีหรือการสร้าง account
 ## > การติดตั้งหรือการตั้งค่า (Configuration)สำหรับการใช้งานของเครื่องมือต่างๆ 
@@ -93,22 +93,11 @@
 ![Screenshot 2023-08-17 195008](https://github.com/s6501012610017/TuachuayDekHor/assets/142489002/754675b5-9108-4e95-b531-a93379c32e7f)
 
 * สำหรับผู้ที่ดาวน์โหลด Visual Studio Code แล้ว ให้ทำตามนี้(แต่ถ้ายังไม่ดาวน์โหลดให้ดาวน์โหลดให้เรียบร้อยก่อน)
-1. เปิด Visual Studio Code กด Extentions 
+* Install Express
 
-![S__122118196](https://github.com/s6501012610017/TuachuayDekHor/assets/142489002/aad8534a-5ddd-4afd-9010-e5bcc2e4610f)
+1.เปิด Visual Studio Code แล้วเปิด terminal จากนั้นพิมพ์คำว่า npm install express
 
-2. Prettier-Code Formatter ทำการ Install
-
-![Screenshot 2023-08-17 194027](https://github.com/s6501012610017/TuachuayDekHor/assets/142489002/d1f00ed4-740c-4dd3-a46b-2dc685443ca4)
-
-3. พิมพ์คำว่า React แล้วดาวน์โหลดดังภาพ
-* Simple React Snippets 
-
-![Screenshot 2023-08-17 195225](https://github.com/s6501012610017/TuachuayDekHor/assets/142489002/3530b947-04f5-45d9-9cf8-b34f765cd887)
-
-* VS Code ES7+ React/Redux/React-Native/JS snippets
-
-![Screenshot 2023-08-17 195302](https://github.com/s6501012610017/TuachuayDekHor/assets/142489002/2ffa1df5-f4cb-4fbb-bcfb-b5de2d30909e)
+2.ติดตั้งสำเร็จ
 
 ***
 # 4. Software Tools and Library: Visual Studio Code 
