@@ -25,6 +25,19 @@
 ![Screenshot 2023-08-17 160729](https://github.com/s6501012610017/TuachuayDekHor/assets/142489002/7d3fa638-fe36-4249-8405-0b2ea01ab23b)
 6. เพิ่มสำเร็จ
 ![Screenshot 2023-08-17 161055](https://github.com/s6501012610017/TuachuayDekHor/assets/142489002/e3b5ba69-b419-4858-814d-5badfacf9fec)
+## > การตอบรับคำเชิญ (accept invite)
+1.เช็คที่กล่องข้อความ
+![S__17072145](https://github.com/s6501012610017/TuachuayDekHor/assets/142489661/ae268f09-164d-487d-8669-cbf013df309a)
+
+2.กดเข้าไปดูข้อความที่ส่งมา
+![S__17072146](https://github.com/s6501012610017/TuachuayDekHor/assets/142489661/897822cb-1316-4668-b7b5-deb0cd406d69)
+
+3.กดรับคำเชิญ
+![S__17072147](https://github.com/s6501012610017/TuachuayDekHor/assets/142489661/c68e941a-233a-4b1f-9ebb-a89f74b59a80)
+
+4.อยู่ในทีม
+![Screenshot 2023-08-22 143331](https://github.com/s6501012610017/TuachuayDekHor/assets/142489661/ba8deef3-8168-42ae-a7c4-c649a21976f3)
+
 ***
 # 2.Cloud for App Deployment : Onedrive
 ## > วิธีการสมัคร (Registration)
