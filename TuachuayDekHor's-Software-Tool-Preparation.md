@@ -102,6 +102,7 @@
 ![Screenshot 2023-08-22 210107](https://github.com/s6501012610017/TuachuayDekHor/assets/142489661/069c3eb1-1012-417c-a773-5a2d8dea4224)
 
 * Install React
+
 1.ทำการค้นหาใน google พิมพ์ 'react developer tools' หรือกดที่ลิงค์ : https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi
 
 ![2](https://github.com/s6501012610017/TuachuayDekHor/assets/142489002/2400a2ee-ed82-4cec-a84a-957c90395789)
