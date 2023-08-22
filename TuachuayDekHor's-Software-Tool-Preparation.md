@@ -111,7 +111,7 @@
 ![Screenshot 2023-08-17 195302](https://github.com/s6501012610017/TuachuayDekHor/assets/142489002/2ffa1df5-f4cb-4fbb-bcfb-b5de2d30909e)
 
 ***
-# 4. Software Tools and Library: Visual Studio Code and Python
+# 4. Software Tools and Library: Visual Studio Code 
 ## > วิธีการสมัคร (Registration)
 * ไม่มีการสมัครบัญชีหรือการสร้าง account
 ## > การติดตั้งหรือการตั้งค่า (Configuration)สำหรับการใช้งานของเครื่องมือต่างๆ 
@@ -136,14 +136,3 @@
 
 ![Screenshot 2023-08-17 211045](https://github.com/s6501012610017/TuachuayDekHor/assets/142489002/54524ce5-f4d9-4506-a82a-188fe5a1a4fb)
 
-* การติดตั้งส่วนขยาย python ลงใน Visual Studio Code
-1. เข้าสู่เว็บไซต์ : https://www.python.org/ กดเลือก Downloads เวอร์ชั่นตามระบบปฏิบัติการของคุณ
-
-![Screenshot 2023-08-17 170106](https://github.com/s6501012610017/TuachuayDekHor/assets/142489002/22562ee4-9c4d-4419-862a-36164b2a93ff)
-
-2. Install ลงเครื่องคอมพิวเตอร์
-3. กดเรียกใช้ Visual Studio Code ในเครื่อง แล้วคลิก Extensions ค้นหา”Python”ในแถบค้นหา
-
-![Screenshot 2023-08-17 210207](https://github.com/s6501012610017/TuachuayDekHor/assets/142489002/66478678-9e9b-459e-9853-3899317cc3a8)
-
-4. เมื่อ Install Python extension for Visual Studio Code สำเร็จ จากนั้นจึงเริ่มเขียนโค้ดและทำงานของคุณได้เลย
